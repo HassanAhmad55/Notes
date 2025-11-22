@@ -1,0 +1,207 @@
+Data Collection Type
+A data collection type is a collection of related values that are organized in a specific way so that they can be used effectively.
+
+List
+The list is the simplest data collection type in Python and it can store multiple values in a single variable
+
+Element
+An element is one of the values in a list (or other data collection type); elements can also be called items.
+
+Index
+The index (also known as position) is an integer value that indicates an element in a data collection type like a list.
+
+Mutable
+Mutable means that we’re able to change items, add items, or delete items from a data collection type after it has been
+created.
+
+slice
+The slice operator also works on lists to allow us to return or update specific elements within the list. The slice operator works on any data collection types that are ordered, so this operator will work with lists and tuples.
+
+.append()
+The .append() method allows us to add a new element to the end of a list or other data collection type.
+
+.insert()
+The .insert() method allows us to add an element to a list or other data collection type, in any position.
+
+.extend()
+The .extend() method takes a list (or other data collection type) as an argument and then appends (or adds) all of those elements to the end of another list or data collection
+
+sort()
+The .sort() method arranges all of the elements in a list (or other data collection type) from the lowest to highest. If the
+values are strings, the result will be a list of strings in alphabetical order.
+
+.pop()
+The .pop() method modifies the list (or other data collection type) and returns the element that was removed.
+
+del
+del is a reserved keyword and used as the del statement to delete an element. It does not return anything.
+
+.remove()
+Use the .remove() method if we know the element of a list (or other data collection type) we wish to remove (but not the index); the .remove() method takes away the first instance that the element occurs. If the element does not exist, using this method will raise an error.
+
+max()
+The max function (stands for maximum) returns the largest value in a list (or other data collection type).
+
+min()
+The min function (stands for minimum) returns the smallest value in a list (or other data collection type).
+
+len()
+The len function (stands for length) returns the number of elements in a list (or other data collection type).
+
+sum()
+The sum function returns a number, sum of all values in a list (or other data collection type).
+
+Iteration
+Iteration is the repetition of a process. For programming, that is basically the repetitive execution of code to do something.
+
+Iterable
+Iterable sounds complex but it is just a fancy name for a Python object that is capable of going through its members one at a time.
+
+Iterator
+Iterator is a type of object that contains a countable number of values. More simply, the iterator is an object that can be used to
+traverse and move through all its values (elements) within an iterable object.
+
+iter()
+The iter() function is used to create an iterator by initializing the object that was passed to it.
+
+next()
+The next() function is used to move to the next value (element) in an iterable object.
+
+Sets
+Sets are a data collection type that is used to store multiple elements in a single variable similar to the other data collection types. Set elements are unordered and unchangeable.
+
+.add()
+Once a set is created, if we wanted to add an element to a set, we would use the .add() method. If the element already exists, the .add() method will not add the element to the set.
+
+.update()
+Use the .update() method to add elements from another iterable object (data collection type) into the current iterable object. If an element exists in both objects, only one element will be updated to the combined data collection type.
+
+.discard()
+The .discard() method removes a specified element from the data collection type object. The .discard() method will not raise an error if the element does not exist in the object.
+
+Tuple
+A tuple is a data collection type that is ordered and unchangeable. This means that a tuple uses an indexing structure for its                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       order and its elements can’t be changed after it has been defined.
+
+Dictionary
+A dictionary is like a list, but more generalized. Dictionaries store data values in key:value pairs that are changeable, meaning that we can change, add or remove elements after the dictionary has been created. Dictionaries cannot have two elements of the same key.
+
+key:value pair
+Used with the dictionary data collection type. Think of a dictionary as a mapping between the index positions (which are called the keys) and a set of values (elements). Each key maps to a value. The association of a key and a value (element) is called a key:value pair.
+
+dict()
+The dict() function creates a new dictionary with no elements.
+
+.values()
+The .values() method returns an object that contains the values of the dictionary as a list.
+
+None
+The type None is a return type that simply means that there is no data that’s returned.
+
+strip()
+The .strip() method is a string method that removes any spaces before the first character or after the last character
+
+When Lists Are Used:
+When the data is changing over time. Since lists are mutable, we can change the elements at any time.
+
+When data is homogenous (groupings of similar elements) such as a group of names or a group of prices.
+
+If you’d like to repeat the same steps over a group of elements in a data collection type.
+
+When you’re keeping track of one group such as the number of elements in a data collection type or the order of the elements in a data collection type.
+
+When Sets Are Used:
+When data is meant to be constant and not to change. Remember, sets are immutable. We can add or remove elements  but cannot change or replace an element once the set is created.
+
+When data is meant to be unique. 
+Sets do not allow duplicate values.
+
+If we need to find the elements that are in two sets or the complete list of elements in both sets without duplication.
+
+When Tuples Are Used:
+When data is NOT changing over time. Remember, tuples are completely unchangeable, meaning that we cannot change, add, or remove elements after the tuple has been created.
+
+When data is heterogeneous (diverse), meaning you may not have the same types of elements in the iterable object, such as having a name as one element and age as another element.
+
+When repeating the same code over each piece of data in a tuple.
+
+When we need order. If we recall, lists and tuples are ordered, so elements can be found by index positions.
+
+When Dictionaries are used:
+When you need to associate two or more pieces of data.
+
+When you’re keeping count of multiple things like the number of words that are used in a paragraph or the number of times a number is entered.
+
+When you’re keeping track of multiple things you’ve seen, organized by some category such as the number of blue items that appear or the number of appetizers on a menu.
+
+Indefinite Iteration
+A loop that is not specified in advance on how many times to be run; it repeats as long as a condition is met. In Python, indefinite loops are typically created using the while loop.
+
+Definite Iteration
+With definite iteration, the number of times the block of code runs should be explicitly defined when the loop actually starts. Typically, this is implemented using the for loop. The for loop has a specific start and endpoint.
+
+while
+The while loop is one of the most commonly used loops. It keeps going as long as some condition is true.
+
+Body of the Loop
+The body of the loop represents the indented block of code that should be executed repeatedly within the loop during each loop iteration.
+
+Iteration Variable
+The variable that changes each time the loop executes and controls when the loop finishes.
+
+Infinite Loop
+An infinite loop is a loop in which the terminating condition is never satisfied or for which there is no terminating condition.
+
+for
+In Python, definite iteration loops are generally called for loops. Python’s for loop is a data collection-based iteration (loops
+through iterable objects such lists, sets, tuples, dictionaries, and even strings)
+
+while
+The while loop is one of the most commonly used loops. It keeps going as long as some condition is true.
+
+range()
+The range() function takes multiple parameters, the starting number (0 by default), and the ending number. This function will increment by 1 (by default) and then stop before a designated number. The function can take an optional third parameter to change the step value (increment or decrement by a specific value other than the default of 1).
+
+end
+The end parameter is a function of the print() function. Using the end parameter, we are able to change the default operation of the print() function, namely to prevent the print() function from creating a new line.
+
+Debugging by Bisection
+Debugging by bisection is the practice of breaking your program code into “sections” for debugging and validation purposes. This will help speed up the debugging process since you may be able to find issues within a section rather than the full program.
+
+Return Statement
+The return statement is an important part of functions and methods as it allows the functions and methods to return Python objects back to the code that called them. The return statement is the actual line that starts with the word "return".
+
+Return Value
+These objects that are being returned from the return statement are called the function or method’s return value.
+
+return
+The reserved keyword return is used to exit a function and return a value, either an optional return value we specify or None if no value is specified
+
+divmod()
+The divmod() function takes in two numbers as arguments and returns two numbers in a tuple
+
+Encapsulation
+Encapsulation is an important part of programming where we try to bundle data and functions that belong to a specific topic into a single unit. We do this to restrict direct access to some parts of the function.
+
+Recursion
+With recursion, we have a function call itself with a base case to exit the recursive cycle.
+
+Base Case
+The base case is where the program no longer calls itself recursively and allows a recursive function to end.
+
+isinstance()
+The isinstance() function takes in a variable and the data type as parameters and returns if that variable is of that datatype or not.
+
+raise
+The raise statement allows the programmer to force a specified exception to occur when it is called.
+
+Flow of Execution
+The order in which statements are executed is called the flow of execution. Execution always begins at the first statement of the program. Statements are executed one at a time, in order from top to bottom.
+
+Local Scope
+Local scope means that the variables can only be accessed within the block, function, method, or class that they are initialized or used.
+
+Global Scope
+Global scope means variables can be accessed throughout the entire program.
+
+.format() method
+With the .format() method, any character value(s) within curly brackets are replaced with the objects that are passed to the .format() method.
